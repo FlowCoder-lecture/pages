@@ -2,7 +2,7 @@
 
 이 저장소의 `index.html` 하나가 그대로 웹 페이지가 됩니다.
 
-- 배포된 주소: https://flowcoder-lecture.github.io/test/
+- 배포된 주소: https://flowcoder-lecture.github.io/pages/
 - 화면: 실습용 가상 데이터로 만든 제품 분기 실적 대시보드(차트 · 표 · 다크 모드)
 
 ## 내 저장소로 따라 하기 (터미널 없이 웹 화면에서)
